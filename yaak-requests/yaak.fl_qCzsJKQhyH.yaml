@@ -1,0 +1,13 @@
+type: folder
+model: folder
+id: fl_qCzsJKQhyH
+createdAt: 2025-10-27T13:39:27.585083899
+updatedAt: 2025-10-28T12:09:54.055578654
+workspaceId: wk_iL5iGiZqBz
+folderId: null
+authentication: {}
+authenticationType: none
+description: ''
+headers: []
+name: Auth
+sortPriority: 1000.0

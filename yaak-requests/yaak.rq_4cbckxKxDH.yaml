@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_4cbckxKxDH
+createdAt: 2025-10-28T11:24:01.078267955
+updatedAt: 2025-10-28T12:19:31.962932793
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_8MZ5Sze4dS
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: GetUserByEmail
+sortPriority: 3000.0
+url: ${[ BASE_URL ]}/user/email/${[ url.encode(value=b64'YWJAYS5jb20') ]}
+urlParameters: []

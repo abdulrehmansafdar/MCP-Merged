@@ -1,0 +1,26 @@
+type: http_request
+model: http_request
+id: rq_rHCiEoVYV4
+createdAt: 2025-11-02T12:58:42.735743492
+updatedAt: 2025-11-02T12:59:28.421008860
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_qCzsJKQhyH
+authentication: {}
+authenticationType: null
+body:
+  text: |
+    {
+      "email": "a@user.com"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: yqaik4Cfvj
+method: POST
+name: Forgot Password
+sortPriority: 0.0032
+url: ${[ BASE_URL ]}/auth/forgot-password
+urlParameters: []

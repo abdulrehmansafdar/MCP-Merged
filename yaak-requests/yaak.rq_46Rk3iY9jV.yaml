@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_46Rk3iY9jV
+createdAt: 2025-11-02T12:03:50.306326216
+updatedAt: 2025-11-02T12:18:02.058368940
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_GGwLxZ5Y6B
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "oldPassword": "hello123",
+      "newPassword": "hello1234"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: TPTF0mgtxG
+method: PATCH
+name: Change Password
+sortPriority: 0.0009
+url: ${[ BASE_URL ]}/user/change-password
+urlParameters: []

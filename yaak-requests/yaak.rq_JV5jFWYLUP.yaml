@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_JV5jFWYLUP
+createdAt: 2025-11-02T11:49:10.927933462
+updatedAt: 2025-11-21T11:14:00.582209700
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_qCzsJKQhyH
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "user@user.com",
+      "password": "hello123"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: yqaik4Cfvj
+method: GET
+name: Verify email address
+sortPriority: 0.0011
+url: ${[ BASE_URL ]}/auth/verify-email?token=c0f567466ea92e306bf23114aaf64759600035d7be61cd9f12e21c865ca3657c
+urlParameters: []

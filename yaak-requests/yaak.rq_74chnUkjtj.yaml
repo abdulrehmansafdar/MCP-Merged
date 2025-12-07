@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_74chnUkjtj
+createdAt: 2025-10-28T11:25:41.912421902
+updatedAt: 2025-10-28T12:20:08.071206844
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_8MZ5Sze4dS
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: GetAllUsers
+sortPriority: 4000.0
+url: ${[ BASE_URL ]}/user/all
+urlParameters: []

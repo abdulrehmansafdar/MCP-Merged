@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_otNbPpJey7
+createdAt: 2025-10-28T11:22:55.418885957
+updatedAt: 2025-10-28T12:20:01.887278246
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_8MZ5Sze4dS
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: GetUserById
+sortPriority: 2000.0
+url: ${[ BASE_URL ]}/user/e40064e8-b9ea-404e-96db-e0f583b69708
+urlParameters: []

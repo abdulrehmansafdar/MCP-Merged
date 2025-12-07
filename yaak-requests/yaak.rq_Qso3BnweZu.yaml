@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_Qso3BnweZu
+createdAt: 2025-10-28T12:18:39.679773329
+updatedAt: 2025-11-03T04:50:51.757515220
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_8MZ5Sze4dS
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: DELETE
+name: DeleteUserByEmail
+sortPriority: 0.0
+url: ${[ BASE_URL ]}/user/email/${[ url.encode(value=b64'YWJAYS5jb20') ]}
+urlParameters: []

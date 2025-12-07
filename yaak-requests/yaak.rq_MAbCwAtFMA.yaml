@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_MAbCwAtFMA
+createdAt: 2025-10-28T12:17:29.039390271
+updatedAt: 2025-10-28T12:19:58.615008575
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_8MZ5Sze4dS
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: DELETE
+name: DeleteUserById
+sortPriority: 1000.0
+url: ${[ BASE_URL ]}/user/78ccf9aa-f192-49b4-8c9a-45c780facc0d
+urlParameters: []

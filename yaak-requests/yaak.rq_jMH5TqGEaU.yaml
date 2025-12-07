@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_jMH5TqGEaU
+createdAt: 2025-11-02T13:04:42.080608754
+updatedAt: 2025-11-02T13:05:23.054458130
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_qCzsJKQhyH
+authentication: {}
+authenticationType: null
+body:
+  text: |
+    {
+      "token": "8c1609740831cb76a56f785e955e5ca6e1a99bbfea0f4ad73c65554789ddf7dc",
+      "newPassword": "hello1234"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: yqaik4Cfvj
+method: POST
+name: Reset Password
+sortPriority: 0.0043
+url: ${[ BASE_URL ]}/auth/reset-password
+urlParameters: []

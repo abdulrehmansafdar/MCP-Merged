@@ -1,0 +1,26 @@
+type: http_request
+model: http_request
+id: rq_FV5Xw5Zm3H
+createdAt: 2025-11-02T12:54:10.329348404
+updatedAt: 2025-11-02T12:56:33.639110318
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_qCzsJKQhyH
+authentication: {}
+authenticationType: null
+body:
+  text: |
+    {
+      "email": "a@user.com"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: yqaik4Cfvj
+method: POST
+name: Resend Verfication Email
+sortPriority: 0.0021000000000000003
+url: ${[ BASE_URL ]}/auth/resend-verification
+urlParameters: []

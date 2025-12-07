@@ -1,0 +1,14 @@
+type: folder
+model: folder
+id: fl_8MZ5Sze4dS
+createdAt: 2025-10-28T12:19:14.923905057
+updatedAt: 2025-10-28T12:19:42.128378160
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_GGwLxZ5Y6B
+authentication:
+  token: ${[ AdminToken ]}
+authenticationType: bearer
+description: ''
+headers: []
+name: Admin Only
+sortPriority: -1761654000000.0

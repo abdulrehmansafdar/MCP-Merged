@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_JNBJyxEXqW
+createdAt: 2025-10-21T15:28:42.993241338
+updatedAt: 2025-11-21T07:13:23.925778300
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_qCzsJKQhyH
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "abdul@user.com",
+      "password": "hello123",
+      "name": "admin"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: ARnuu4Xc5X
+method: POST
+name: signup
+sortPriority: 0.0
+url: ${[ BASE_URL ]}/auth/signup
+urlParameters: []

@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_7WyUezS4ns
+createdAt: 2025-10-27T13:43:13.579645322
+updatedAt: 2025-11-03T04:49:58.924072874
+workspaceId: wk_iL5iGiZqBz
+folderId: fl_qCzsJKQhyH
+authentication: {}
+authenticationType: null
+body:
+  text: |+
+    {
+      "email": "admin@user.com",
+      "password": "hello123"
+    }
+
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: yqaik4Cfvj
+method: POST
+name: login
+sortPriority: 0.0
+url: ${[ BASE_URL ]}/auth/login
+urlParameters: []
